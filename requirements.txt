@@ -1,0 +1,8 @@
+langchain>=0.2.0
+langchain-unstructured
+langchain-llama
+faiss-cpu
+llama-cpp-python
+sentence-transformers
+streamlit
+unstructured[pdf]
